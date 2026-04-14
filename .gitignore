@@ -1,0 +1,40 @@
+# Build directories
+/build/
+/out/
+/dist/
+
+# CMake and Ninja generated files
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
+CMakeFiles/
+
+# CTest
+Testing/
+CTestTestfile.cmake
+DartConfiguration.tcl
+
+# Generated binaries and libraries
+*.o
+*.obj
+*.so
+*.a
+*.lib
+*.dll
+*.dylib
+*.exe
+
+# Logs
+*.log
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
